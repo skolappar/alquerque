@@ -1,5 +1,5 @@
 /* Alquerque – offline after the first visit. */
-const CACHE = 'varlden-alquerque-v3';
+const CACHE = 'varlden-alquerque-v4';
 const ASSETS = ["./", "index.html", "stil.css", "kotten.js", "kotten/hej-utan.svg", "sma-ljud.js", "karta.js", "ai.js", "ram.js", "hopp-motor.js", "app.js", "larare.html", "manifest.webmanifest", "icon-180.png", "icon-512.png"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
