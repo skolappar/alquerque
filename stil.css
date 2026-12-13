@@ -53,6 +53,8 @@ details.vuxen a { color: var(--lank); font-weight: 700; }
   padding: max(8px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) 6px max(10px, env(safe-area-inset-left));
 }
 .spel-topp h2 { flex: 1; margin: 0; font-size: 18px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* a phone: the heading ("Mot Kotten · Mästare") wraps instead of being cut to "Mot Kot…" */
+@media (max-width: 480px) { .spel-topp h2 { white-space: normal; font-size: 15px; line-height: 1.15; } }
 .spel-kropp {
   flex: 1; min-height: 0; display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto auto; grid-template-columns: minmax(0, 1fr);
